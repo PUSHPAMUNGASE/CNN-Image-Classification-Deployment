@@ -143,7 +143,7 @@ function App() {
       formData.append("file", file, "digit.png");
 
       const response = await fetch(
-        "http://127.0.0.1:8000/predict",
+        "https://cnn-backend-o7es.onrender.com/predict",
         {
           method: "POST",
           body: formData,
